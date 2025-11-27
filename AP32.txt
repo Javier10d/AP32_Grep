@@ -4,3 +4,4 @@ $ grep -w "anillo" anillo.txt
 $ grep -vi "anillo" anillo.txt
 $ grep "^Frodo" anillo.txt
 $ grep "Mordor\>" anillo.txt
+$ grep ["fue y que"]ue anillo.txt
